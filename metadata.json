@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Copy of Remix: Remix: Novalife",
+  "description": "A beautifully styled, high-fidelity splash screen for Novalife - Renewing Health, Vitality for Life.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
